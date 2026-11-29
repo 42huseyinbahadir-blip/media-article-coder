@@ -1,0 +1,21 @@
+{
+  "geography": {
+    "Canada (national)": ["canada", "federal", "parliament", "house of commons", "prime minister"],
+    "Ontario": ["ontario", "toronto", "ottawa", "london, ont", "hamilton", "queen's park", "windsor"],
+    "Quebec": ["quebec", "québec", "montreal", "montréal", "laval"],
+    "Western Canada": ["british columbia", "vancouver", "alberta", "calgary", "edmonton", "saskatchewan", "manitoba", "winnipeg"],
+    "Atlantic Canada": ["nova scotia", "halifax", "new brunswick", "newfoundland", "prince edward island"],
+    "Northern Canada": ["yukon", "nunavut", "northwest territories", "iqaluit", "yellowknife"],
+    "United States": ["united states", "u.s.", "washington", "new york", "california", "texas"],
+    "International": ["europe", "china", "india", "united kingdom", "africa", "united nations"]
+  },
+  "ownership": {
+    "Public broadcaster": ["CBC News", "Radio-Canada", "TVO", "CBC"],
+    "Private corporate": ["CTV News", "Global News", "Toronto Star", "National Post", "The Globe and Mail", "London Free Press"],
+    "Independent": ["The Narwhal", "The Tyee", "The Local", "Canadaland"]
+  },
+  "government": {
+    "keywords": ["government", "minister", "ministry", "premier", "prime minister", "parliament", "legislation", "regulation", "policy", "federal", "provincial", "municipal", "city council", "funding", "bill", "mayor"],
+    "central_threshold": 4
+  }
+}
